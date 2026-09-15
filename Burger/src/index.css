@@ -1,0 +1,58 @@
+/* ===== Reset & Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bk-brown: #502314;
+  --bk-red: #d62300;
+  --bk-orange: #ff8732;
+  --bk-yellow: #f5ebdc;
+  --bk-cream: #f5f0eb;
+  --bk-dark: #1a1a1a;
+  --bk-white: #ffffff;
+  --radius: 8px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bk-cream);
+  color: var(--bk-dark);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--bk-red);
+  color: var(--bk-white);
+}
+
+.btn-secondary {
+  background-color: var(--bk-brown);
+  color: var(--bk-white);
+}
