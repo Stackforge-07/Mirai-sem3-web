@@ -1,0 +1,17 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.img{
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  display: grid;
+
+}
+
+.img img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
